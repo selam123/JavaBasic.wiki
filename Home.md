@@ -1,0 +1,1 @@
+In this repository i share solution of exercises in the Daniel Liang's Java book.
